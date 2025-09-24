@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product display</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="crud">
+      <div class="header">
+        <h1>cruds</h1>
+        <p>product management system</p>
+      </div>
+      <div class="input">
+        <input type="text" placeholder="title" id="title" />
+
+        <div class="price">
+          <input
+            type="number"
+            onclick="getTitle()"
+            id="price"
+            placeholder="price"
+          />
+
+          <input
+            type="number"
+            onclick="getTitle()"
+            id="taxes"
+            placeholder="taxes"
+          />
+
+          <input
+            type="number"
+            onclick="getTitle()"
+            id="ads"
+            placeholder="ads"
+          />
+
+          <input
+            type="number"
+            onclick="getTitle()"
+            id="discount"
+            placeholder="discount"
+          />
+          <small id="total">23557</small>
+        </div>
+        <input type="text" placeholder="count" id="count" />
+        <input type="text" placeholder="category" id="category" />
+        <button id="submit">create</button>
+      </div>
+      <div class="output">
+        <div class="searchBlock">
+          <input
+            onkeyup="searchData(value)"
+            type="search"
+            placeholder="search"
+            id="search"
+          />
+
+          <div class="search">
+            <button id="searchTitle" onclick="getSearchMood(id)">
+              search by title
+            </button>
+            <button id="searchCategory" onclick="getSearchMood(id)">
+              search by category
+            </button>
+          </div>
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>id</th>
+              <th>title</th>
+              <th>price</th>
+              <th>taxes</th>
+              <th>ads</th>
+              <th>discount</th>
+              <th>total</th>
+              <th>category</th>
+              <th>update</th>
+              <th>delate</th>
+            </tr>
+          </thead>
+
+          <div id="DlateAll"></div>
+          <tbody id="tbody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
